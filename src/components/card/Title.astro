@@ -4,7 +4,7 @@ import Link from './Link.astro'
 
 type Props<Tag extends HTMLTag> = Polymorphic<{ as: Tag; href?: string }>
 
-const { href, as: Tag } = Astro.props
+const { href, as: Tag = 'h2' } = Astro.props
 ---
 
 <Tag
